@@ -1,0 +1,66 @@
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    background-color: #fefffd; /* Blanco */
+    color: #001444; /* Azul muy oscuro para texto */
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Header ---
+   Header styles moved to static/css/global.css to centralize theme. */
+
+/* --- Contenedor Principal --- */
+#container {
+    background: #fefffd;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 20, 68, 0.1);
+    margin-top: 3rem;
+    border: 1px solid #dee2e6;
+}
+
+#container h1 {
+    font-size: 1.8rem;
+    color: #182039;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+/* --- Entradas y Selectores --- */
+input, select {
+    width: calc(100% - 2rem);
+    padding: 0.8rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    transition: border-color 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #004b87;
+    outline: none;
+}
+
+/* --- Botones ---
+   Button styles moved to static/css/global.css for consistency. */
+
+/* --- Elementos Adicionales --- */
+.hidden {
+    display: none;
+}
+
+#turnoDisplay {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 1.5rem 0;
+    color: #004b87;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    border: 2px dashed #004b87;
+}

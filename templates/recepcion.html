@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Recepción - Turnero Odontológico{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/recepcion.css') }}">
+{% endblock %}
+
+{% block header_title %}Panel de Recepción{% endblock %}
+
+{% block content %}
+    <h2 style="text-align:center;margin-top:1rem">Turnos Pendientes</h2>
+
+    <div style="max-width:1100px;margin:0 auto;">
+        <table class="card">
+            <thead>
+                <tr>
+                    <th>Turno</th>
+                    <th>Número de identificación</th>
+                    <th>Servicio</th>
+                    <th>Acción</th>
+                </tr>
+            </thead>
+            <tbody id="listaTurnos"></tbody>
+        </table>
+    </div>
+
+    <!-- Modal Consultorio -->
+    <div id="modalConsultorio" class="modal">
+        <div class="modal-content card">
+            <h2>Enviar a Consultorio</h2>
+            <label>Número de consultorio:</label>
+            <input type="text" id="inputConsultorio" placeholder="">
+            <div class="modal-buttons">
+                <button class="btn-confirmar" onclick="confirmarConsultorio()">Confirmar</button>
+                <button class="btn-cancelar" onclick="cerrarModalConsultorio()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalOk" class="modal">
+        <div class="modal-content card">
+            <h2 id="msgConfirmacion"></h2>
+            <button class="btn-confirmar" onclick="cerrarModalOk()">Aceptar</button>
+        </div>
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/recepcion.js') }}"></script>
+{% endblock %}

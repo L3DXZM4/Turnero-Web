@@ -1,0 +1,62 @@
+/* Estilos específicos para la vista de Consultorio */
+:root{
+    --primary:#004b87;
+    --accent:#f2a900;
+    --bg:#f8fafb;
+    --card:#ffffff;
+}
+body{
+    background:var(--bg);
+    font-family:Segoe UI, Roboto, Arial, sans-serif;
+    color:#222;
+}
+.turnos-container{
+    padding:1rem;
+}
+/* Modal */
+.modal{
+    position:fixed;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:rgba(0,0,0,0.45);
+    z-index:1000;
+}
+.modal-content{
+    background:var(--card);
+    padding:1.2rem 1.4rem;
+    border-radius:12px;
+    width:min(520px,94%);
+    box-shadow:0 8px 30px rgba(0,0,0,0.15);
+    text-align:center;
+}
+.modal-content h2{
+    margin:0 0 .6rem;
+    color:var(--primary);
+}
+.modal-content p{color:#444;margin:0 0 0.6rem}
+.modal-content input{
+    width:100%;
+    padding:0.9rem 0.8rem;
+    font-size:1.1rem;
+    border:1px solid #d9d9d9;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+.modal-content input:focus{outline:none;border-color:var(--primary);box-shadow:0 2px 8px rgba(0,75,135,0.12)}
+.modal-buttons{display:flex;justify-content:center;margin-top:0.9rem}
+.btn-confirmar{
+    background:var(--primary);
+    color:#fff;
+    border:none;
+    padding:0.7rem 1.2rem;
+    border-radius:8px;
+    font-size:1rem;
+    cursor:pointer;
+}
+.btn-confirmar:hover{opacity:0.95}
+/* Small screens */
+@media (max-width:520px){
+    .modal-content{padding:1rem}
+}

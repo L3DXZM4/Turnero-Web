@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Consultorio {{ numero_consultorio }} - Turnero Odontológico{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sala_espera.css') }}">
+{% endblock %}
+
+{% block header_title %}Consultorio {{ numero_consultorio }}{% endblock %}
+
+{% block content %}
+    <div id="turnos-container" class="turnos-container">
+        <!-- Los turnos llamados para este consultorio aparecerán aquí -->
+    </div>
+
+    <audio id="notificationSound" src="{{ url_for('static', filename='audio/notificacion.wav') }}" preload="auto"></audio>
+
+    <div id="sound-enable-container" style="text-align: center; margin-top: 1rem; display: none;">
+        <button id="enableSoundBtn" class="btn-confirmar">Habilitar Sonido</button>
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/consultorio_display.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,58 @@
+/* Reglas globales que usan la paleta de la universidad */
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    display: block;
+}
+
+.header{
+    background: linear-gradient(90deg,var(--usc-dark), var(--usc-blue));
+    padding: 0.6rem 1rem;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    border-bottom: 4px solid var(--usc-gold);
+    min-height:64px;
+}
+.header-inner{max-width:1200px;margin:0 auto;width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.header .title{flex:1;display:flex;align-items:center;justify-content:center}
+.header .title h1{margin:0;color:var(--card);font-size:1.15rem;letter-spacing:0.6px;text-transform:uppercase}
+.header img.logo{height:56px;width:auto}
+
+main{padding:1.2rem}
+
+/* Botones coherentes */
+button, .btn-confirmar, .llamar-btn{
+    background: var(--usc-blue);
+    color: white;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+button:hover, .btn-confirmar:hover, .llamar-btn:hover{background:var(--usc-mid)}
+
+/* Contenedores y tarjetas */
+.card{
+    background: var(--card);
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    padding: 1rem;
+}
+
+/* Ajustes responsive pequeños */
+@media (max-width:520px){
+    .header img.logo{height:44px}
+    .header .title h1{font-size:1rem}
+}
+
+/* Form and card utilities */
+.card-centered{max-width:540px;margin:1.2rem auto;padding:1.25rem}
+.form-input{width:100%;padding:0.8rem;border:1px solid #d9d9d9;border-radius:8px;font-size:1rem;box-sizing:border-box}
+.form-btn{display:inline-block;padding:0.7rem 1.2rem;border-radius:8px;background:var(--usc-blue);color:#fff;border:none;cursor:pointer}
+.form-actions{margin-top:0.75rem;text-align:center}
+
+.site-footer{padding:1rem;text-align:center;color:var(--muted);font-size:0.9rem}

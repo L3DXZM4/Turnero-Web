@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block title %}Sala de Espera - Turnero Odontológico{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sala_espera.css') }}">
+{% endblock %}
+
+{% block header_title %}Sala de Espera{% endblock %}
+
+{% block content %}
+    <div id="turnos-container" class="turnos-container">
+        <!-- Turnos generados por JS -->
+    </div>
+
+    <audio id="notificationSound" src="{{ url_for('static', filename='audio/notificacion.wav') }}" preload="auto"></audio>
+
+    <div id="sound-enable-container" style="text-align: center; margin-top: 1rem; display: none;">
+        <button id="enableSoundBtn" class="btn-confirmar">Habilitar Sonido</button>
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/sala_espera.js') }}"></script>
+{% endblock %}

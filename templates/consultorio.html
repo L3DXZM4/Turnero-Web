@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Consultorio - Turnero Odontológico{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/sala_espera.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/recepcion.css') }}"> <!-- Para los modales -->
+{% endblock %}
+
+{% block header_title %}Consultorio{% endblock %}
+
+{% block content %}
+    <div class="card-centered">
+        <div class="card" style="text-align:center;padding:1.4rem">
+            <h2 style="margin-top:0">Ingresar a Consultorio</h2>
+            <p>Digite el número de su consultorio y presione <strong>Ingresar</strong></p>
+            <input class="form-input" type="text" id="numero-consultorio" placeholder="" aria-label="Número de consultorio">
+            <div class="form-actions">
+                <button id="btn-ingresar" class="form-btn">Ingresar</button>
+            </div>
+        </div>
+    </div>
+
+    <audio id="notificationSound" src="{{ url_for('static', filename='audio/notificacion.wav') }}" preload="auto"></audio>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/consultorio.js') }}"></script>
+{% endblock %}

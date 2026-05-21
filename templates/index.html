@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block title %}Turnero Odontológico - Bienvenido{% endblock %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/menu.css') }}" />
+{% endblock %}
+
+{% block header_title %}Bienvenido{% endblock %}
+
+{% block content %}
+    <div id="container" class="card card-centered">
+        <h2 style="margin-top:0">Turnero Odontológico</h2>
+
+        <!-- Paso 1 -->
+        <div id="step1">
+            <label>Número de identificación:</label>
+            <input class="form-input" type="text" id="idInput" />
+            <div class="form-actions"><button class="form-btn" onclick="continuar()">Continuar</button></div>
+        </div>
+
+        <!-- Paso 2 -->
+        <div id="step2" class="hidden">
+            <h3>Seleccione el servicio</h3>
+            <select id="servicioSelect">
+                <option value="">Seleccione...</option>
+                <option value="HO">Higiene Oral</option>
+                <option value="RO">Rehabilitación Oral</option>
+                <option value="OR">Ortodoncia</option>
+                <option value="EN">Endodoncia</option>
+                <option value="PE">Periodoncia</option>
+                <option value="ES">Estética Dental</option>
+                <option value="CI">Cirugía Oral</option>
+            </select>
+            <div class="form-actions"><button class="form-btn" onclick="tomarTurno()">Tomar turno</button></div>
+        </div>
+
+        <!-- Paso 3 -->
+        <div id="step3" class="hidden">
+            <p id="turnoDisplay"></p>
+            <div class="form-actions"><button class="form-btn" onclick="volverInicio()">Aceptar</button></div>
+        </div>
+    </div>
+{% endblock %}
+
+{% block scripts %}
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,18 @@
+:root{
+    /* Paleta Universidad Santiago de Cali (ajustada) */
+    --usc-dark: #182039; /* header oscuro */
+    --usc-blue: #004b87; /* azul principal */
+    --usc-mid: #224085;  /* azul medio */
+    --usc-gold: #cf9b0d; /* acento dorado/ocre */
+    --bg: #fefffd;       /* fondo claro */
+    --muted: #f8f9fa;    /* gris suave */
+    --text: #001444;     /* texto principal */
+    --card: #ffffff;     /* tarjetas */
+}
+
+/* Tipografía base (puede ajustarse) */
+html, body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}

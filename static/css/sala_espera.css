@@ -1,0 +1,82 @@
+/* General */
+body {
+    /* Definición de la paleta de colores */
+    --color-fondo: #fefffd;
+    --color-texto-principal: #001444;
+    --color-header: #182039;
+    --color-header-texto: #fefffd;
+    --color-borde-dorado: #cf9b0d;
+    --color-borde-tarjeta: #224085;
+    --color-turno-numero: #004b87;
+    --color-turno-consultorio: #182039;
+
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-principal);
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+/* Header moved to static/css/global.css to ensure consistent theme */
+
+/* Contenedor principal de turnos - CAMBIO A FLEXBOX */
+.turnos-container {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column; /* Apilado vertical */
+    align-items: center; /* Centrado horizontal */
+    gap: 1.5rem;
+    height: calc(100vh - 125px); /* Ajustar altura */
+    overflow-y: auto;
+}
+
+/* Estilo de la tarjeta de turno */
+.turno-card {
+    background: var(--color-fondo);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 20, 68, 0.15);
+    border: 2px solid var(--color-borde-tarjeta);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    text-align: center;
+    width: 80%;
+    max-width: 450px; /* Ancho máximo de la tarjeta */
+    transition: transform 0.3s ease;
+    will-change: transform;
+}
+
+/* ---- Animaciones de entrada y salida ---- */
+@keyframes fadeInSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.turno-card.entering {
+    animation: fadeInSlide 0.5s ease-out forwards;
+}
+
+/* Número del turno - grande y destacado */
+.turno-numero {
+    font-size: 4.5rem;
+    font-weight: 900;
+    color: var(--color-turno-numero);
+    line-height: 1.1;
+    margin-bottom: 0.5rem;
+}
+
+/* Consultorio */
+.turno-consultorio {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: var(--color-turno-consultorio);
+}
